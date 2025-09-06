@@ -82,6 +82,14 @@ public class FrameWorkNotes {
 	 *           git config --global user.name "Nagababu"
 	 *           git config --global user.email "email.com"
 	 *           git add -A
+	 *           git commit -m "my message"
+	 *           
+	 *           ....
+	 *           Create remote respostry
+	 *           And copy url ->https://github.com/nagababu405/RestAssureredPetStore.git
+	 *           
+	 *           
+	 *           
 	 *           
 	 *           
 	 *           
