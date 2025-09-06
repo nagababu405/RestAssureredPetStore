@@ -88,7 +88,10 @@ public class FrameWorkNotes {
 	 *           Create remote respostry
 	 *           And copy url ->https://github.com/nagababu405/RestAssureredPetStore.git
 	 *           
-	 *           
+	 *           ....
+	 *           Push the code to repositry 
+	 *           git remote add orgin "url"   (Create connection)
+	 *           git push -u origin master
 	 *           
 	 *           
 	 *           
